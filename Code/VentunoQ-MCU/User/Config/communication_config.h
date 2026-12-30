@@ -1,0 +1,12 @@
+#pragma once
+
+#define MOTOR_TIMEOUT_US 400U
+#define MOTOR_STALE_US 60000U
+#define IMU_REQUEST_TIMEOUT_US 2500U
+#ifndef ENABLE_VOFA
+#define ENABLE_VOFA 0  /* UART7 VOFA+ 调试：0 关闭，1 开启 */
+#endif
+#define VOFA_HZ 20U
+#define ROS_TELEMETRY_PERIOD_MS 20U
+#define ROS_FRAME_GAP_MS 500U
+#define XBOX_FRAME_GAP_US 5000U

@@ -1,0 +1,19 @@
+BasedOnStyle: LLVM
+IndentWidth: 4
+TabWidth: 4
+UseTab: Never
+ColumnLimit: 100
+BreakBeforeBraces: Allman
+AllowShortFunctionsOnASingleLine: Empty
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+IndentCaseLabels: true
+SortIncludes: Never
+ReflowComments: false
+StatementMacros:
+  - TX_INTERRUPT_SAVE_AREA
+  - TX_DISABLE
+  - TX_RESTORE
+IndentExternBlock: NoIndent
+AlignArrayOfStructures: Right
+BreakStringLiterals: false
